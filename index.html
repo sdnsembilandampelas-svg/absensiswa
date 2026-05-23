@@ -120,16 +120,18 @@
                </div>
 
                <div class="hidden md:flex w-1/2 wavy-bg flex-col justify-center items-center relative">
-                   <div class="absolute w-72 h-96 bg-white/10 backdrop-blur-sm rounded-3xl border border-white/20 z-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                   <div class="absolute w-80 h-96 bg-white/10 backdrop-blur-sm rounded-3xl border border-white/20 z-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 flex flex-col justify-center items-center text-center p-6 shadow-xl">
+                       <i class="fa-solid fa-school-flag text-5xl text-white mb-6 drop-shadow-md"></i>
+                       <h1 class="text-3xl font-black text-white drop-shadow-lg tracking-wider leading-tight">SDN 09<br>DAMPELAS</h1>
+                       <div class="w-12 h-1 bg-yellow-400 rounded-full my-4"></div>
+                       <p class="text-[10px] text-white/90 font-bold tracking-widest">DINAS PENDIDIKAN PEMUDA DAN OLAHRAGA</p>
+                   </div>
                   
-                   <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Illustration" class="relative z-10 w-64 h-[22rem] object-cover rounded-2xl shadow-lg mt-8">
-                  
-                   <div class="absolute z-20 left-16 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-xl border-4 border-[#eef2ff]">
+                   <div class="absolute z-20 left-12 top-1/2 transform -translate-y-1/2 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-xl border-4 border-[#eef2ff]">
                        <i class="fa-solid fa-bolt text-yellow-400 text-xl"></i>
                    </div>
                </div>
-
-           </div>
+               </div>
        </div>
 
        <div id="view-main" class="hidden flex h-screen bg-gray-100 flex-col md:flex-row">
@@ -259,7 +261,6 @@
                            <table class="w-full text-left border-collapse">
                                <thead>
                                    <tr class="bg-gray-100 text-gray-700" id="thead-rekap">
-                                       <!-- Header tabel akan di-generate oleh JS tergantung Mode Harian/Bulanan -->
                                        <th class="p-4 font-semibold border-b">Waktu (Lokal)</th>
                                        <th class="p-4 font-semibold border-b">NIS</th>
                                        <th class="p-4 font-semibold border-b">Nama</th>
@@ -379,11 +380,11 @@
        let globalDataRekap = [];
        let globalSettings = {
            namaApp: "QR Absensi",
-           namaSekolah: "SMA Negeri 1 Contoh",
-           alamat: "Jl. Pendidikan No. 1, Jakarta",
+           namaSekolah: "SDN 09 DAMPELAS",
+           alamat: "Dinas Pendidikan Pemuda dan Olahraga",
            logo: "",
-           kepsek: "Budi Susanto, M.Pd",
-           nip: "19800101 200501 1 001"
+           kepsek: "-",
+           nip: "-"
        };
 
        let dummySiswa = [
@@ -966,4 +967,3 @@
    </script>
 </body>
 </html>
-
